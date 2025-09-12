@@ -18,10 +18,10 @@ const availabilitySchema = new mongoose.Schema({
     type: String, // Store in "HH:mm" format (e.g., "11:00")
     required: true
   },
-    isBooked: { 
+   isBooked: { 
       type: Boolean, 
       default: false 
-    },
+    }, 
 })
 
-export default mongoose.model("Availability",availabilitySchema);
+export default mongoose.model("Availability",availabilitySchema); 

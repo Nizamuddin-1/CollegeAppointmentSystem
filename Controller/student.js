@@ -71,7 +71,7 @@ export const studentLogin = async(req,res)=>{
          const token = jwt.sign(payload,process.env.JWT_SECRET,{expiresIn:'2h'});
          res.status(200).json({
             Data:student,
-            Token:token,
+            token:token,
             message:"Student Login Successfully"
          });
     }catch(err){

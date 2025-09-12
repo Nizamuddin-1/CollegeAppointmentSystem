@@ -18,5 +18,6 @@ const professorSchema = new mongoose.Schema({
       }
   ],
 });
+ 
 
 export default mongoose.model("Professor",professorSchema);
